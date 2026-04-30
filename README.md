@@ -126,10 +126,8 @@ System Restored
 
 
 ```
-C:\Users\Lenovo\Videos\Screen Recordings\Screen Recording 2026-03-08 134244.mp4
-
+https://drive.google.com/file/d/1U574i8CUWH2uRLOqngw6Rvy-BrPtiHur/view?usp=drive_link
 ```
-C:\Users\Lenovo\Videos\Screen Recordings\Screen Recording 2026-04-15 165616.mp4
 ---
 
 ## 📌 Note
