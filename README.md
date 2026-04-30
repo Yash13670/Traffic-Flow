@@ -124,9 +124,10 @@ System Restored
 
 ## 📸 Demo
 
-"C:\Users\Lenovo\Videos\Screen Recordings\Screen Recording 2026-03-08 134244.mp4"
 
 ```
+C:\Users\Lenovo\Videos\Screen Recordings\Screen Recording 2026-03-08 134244.mp4
+
 ```
 
 ---
